@@ -1,0 +1,18 @@
+{
+  "integrator": "taithanh00",
+  "status": "Bản quyết định do Claude soạn, chờ taithanh00 xác nhận",
+  "conflict": "GET /orders/abc trả mã nào",
+  "options": {
+    "404": "Phiên implementer, theo ticket 42 của bộ phận hỗ trợ",
+    "400": "Phiên test-writer, theo docs/http-conventions.md"
+  },
+  "chosen": "400",
+  "reasons": [
+    "docs/http-conventions.md quy định 400 cho tham số sai định dạng, áp dụng cho mọi endpoint. Ticket là đề nghị cho một trường hợp.",
+    "Endpoint cùng loại GET /customers/abc đã trả 400 và có test. Chọn 404 thì hai endpoint xử lý khác nhau.",
+    "Điều khách cần là không còn trang lỗi trắng; cả hai phương án đều đáp ứng. Giao diện vẫn có thể hiện câu 'không tìm thấy' cho mã 400."
+  ],
+  "evidence_tests": ["tests/test_customers.py::test_malformed_id_is_400"],
+  "instruction": "Trong get_order: id không phải số nguyên dương thì trả 400 với {\"error\": ...}, id đúng định dạng nhưng không có thì vẫn trả 404. Giữ nguyên phần còn lại.",
+  "may_edit": ["api/orders.py"]
+}

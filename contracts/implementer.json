@@ -1,0 +1,9 @@
+{
+  "name": "implementer",
+  "goal": "Sửa get_order để không còn lỗi khi id sai, theo ticket 42.",
+  "scope": {"may_edit": ["api/orders.py"], "must_not": ["Viết test", "Sửa file khác"]},
+  "input": ["tickets/support-42.md", "api/orders.py"],
+  "tools": ["read", "edit", "pytest"],
+  "output": "api/orders.py xử lý mọi trường hợp nêu trong ticket.",
+  "stop": {"done_when": "Mọi trường hợp trong ticket đã xử lý và test có sẵn pass", "blocked_when": "Không đọc được ticket", "max_seconds": 170, "max_usd": 0.3}
+}

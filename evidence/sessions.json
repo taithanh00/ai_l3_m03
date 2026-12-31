@@ -1,0 +1,26 @@
+[
+  {
+    "name": "implementer",
+    "status": "done",
+    "tokens": 40447,
+    "usd": 0.0023,
+    "seconds": 9.0,
+    "denied": []
+  },
+  {
+    "name": "test-writer",
+    "status": "done",
+    "tokens": 69466,
+    "usd": 0.0027,
+    "seconds": 11.3,
+    "denied": []
+  },
+  {
+    "name": "integrator-fix",
+    "status": "done",
+    "tokens": 41260,
+    "usd": 0.0021,
+    "seconds": 10.9,
+    "denied": []
+  }
+]

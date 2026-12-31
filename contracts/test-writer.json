@@ -1,0 +1,10 @@
+{
+  "name": "test-writer",
+  "goal": "Viết test cho get_order theo quy ước mã HTTP của dự án.",
+  "scope": {"may_edit": ["tests/test_orders.py"], "must_not": ["Sửa code trong api/", "Sửa test có sẵn"]},
+  "input": ["docs/http-conventions.md", "api/orders.py"],
+  "tools": ["read", "edit", "pytest"],
+  "output": "tests/test_orders.py: đơn có thật, id không tồn tại (99), id sai định dạng (abc). Phiên khác đang sửa get_order nên test được phép fail lúc này.",
+  "stop": {"done_when": "Đủ test cho các trường hợp trên, kể cả khi còn fail vì code chưa sửa", "blocked_when": "Quy ước không nói rõ mã trả về", "max_seconds": 170, "max_usd": 0.3},
+  "tests_must_pass": false
+}
