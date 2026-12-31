@@ -1,7 +1,7 @@
 # Biên bản giải quyết mâu thuẫn
 
 - **Người chịu trách nhiệm tích hợp:** taithanh00
-- **Tình trạng:** Bản quyết định do Claude soạn, chờ taithanh00 xác nhận
+- **Tình trạng:** Claude soạn, taithanh00 đã xác nhận ngày 2026-12-31 (sau lần chạy lấy bằng chứng)
 - **Mâu thuẫn:** GET /orders/abc trả mã nào
 - **Quyết định:** `400`
 

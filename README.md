@@ -11,7 +11,7 @@ Hai phiên song song cho kết quả mâu thuẫn. Bộ test chung phát hiện,
 | Test chung trước và sau khi giải quyết | [evidence/report.md](evidence/report.md) |
 | Code | [multi/decision.py](multi/decision.py), [run.py](run.py) |
 
-> **Cần xác nhận:** `taithanh00` được ghi là người tích hợp, nhưng nội dung quyết định do Claude soạn. Đọc lại, sửa nếu không đồng ý, rồi đổi `status` trong `decision.json`.
+> **Người quyết định:** `taithanh00` là người tích hợp và đã xác nhận chọn 400 ngày 2026-12-31. Nội dung quyết định do Claude soạn, xác nhận được ghi sau lần chạy lấy bằng chứng.
 
 ## Chuyện gì đã xảy ra
 

@@ -1,6 +1,6 @@
 {
   "integrator": "taithanh00",
-  "status": "Bản quyết định do Claude soạn, chờ taithanh00 xác nhận",
+  "status": "Claude soạn, taithanh00 đã xác nhận ngày 2026-12-31 (sau lần chạy lấy bằng chứng)",
   "conflict": "GET /orders/abc trả mã nào",
   "options": {
     "404": "Phiên implementer, theo ticket 42 của bộ phận hỗ trợ",
